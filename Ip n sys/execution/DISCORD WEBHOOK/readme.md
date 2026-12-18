@@ -17,9 +17,3 @@ You MUST fill in this variable at the top of each file:
 - Works on Windows systems
 - Uses PowerShell to send the webhook request.
 
-### rayzer.sh (Linux Bash)
-- Works on Linux/Unix systems.
-- **Requirements:** Requires `curl` to be installed.
-
----
-**Rayzer Logger System**
